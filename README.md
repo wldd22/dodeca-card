@@ -38,3 +38,15 @@ target digits on the display.
 ### PCB Routing
 
 ![Routing](images/routing.png)
+
+## BOM
+
+Item  | Description  | Quantity  | Source  | Cost  | Amount
+--- | --- | --- | --- | --- | ---
+PCB  |  The board  |  1  |  [JLCPCB](https://jlcpcb.com/)  |  $6.90  |  $6.90
+MCMF006FF3002A50 30kΩ Through Hole Resistor  |  Rset resistor for the MAX7219  |  11  |  [Robu](https://robu.in/product/mcmf006ff3002a50-multicomp-pro-through-hole-resistor-30-kohm-mcmf-series-600-mw-%C2%B1-1-axial-leaded-250-v/)  |  $0.01  |  $0.11
+MAX7219-HLF-5V  |  8 Digit Display Driver IC  |  1  |  [Robu](https://robu.in/product/1-month-warranty-851/)  |  $0.75  |  $0.75
+0.56 inch 4 Digit 7 Segment Display (2 pcs.)  |  Segmented Displays  |  1  |  [Robu](https://robu.in/product/0-56-inch-red-4-digit-7-segment-led-display-cc-12pin/)  |  $0.73  |  $0.73
+Seeed Studio XIAO ESP32S3  |  The microcontroller  |  1  |  [Robu](https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/)  |  $12.03  |  $12.03
+Estimated total shipping  |  -  |  1  |  -  |  -  |  $9.86
+TOTAL  |  |  |  |  |  $30.38
